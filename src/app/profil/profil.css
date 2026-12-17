@@ -1,0 +1,63 @@
+:host {
+  display: grid;
+  min-height: calc(100vh - 136px);
+  place-items: center;
+}
+
+.carte {
+  width: min(100%, 520px);
+  padding: 28px;
+  background: white;
+  border: 1px solid #e5ebf3;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 14px 40px rgba(31, 49, 78, 0.08);
+}
+
+.carte img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 18px;
+  object-fit: cover;
+  border: 6px solid #edf4ff;
+  border-radius: 50%;
+  box-shadow: 0 12px 28px rgba(31, 49, 78, 0.15);
+}
+
+.carte p {
+  margin: 5px 0;
+}
+
+.carte p:nth-of-type(1),
+.carte p:nth-of-type(2) {
+  display: inline;
+  font-size: 1.45rem;
+  font-weight: 800;
+}
+
+.carte p:nth-of-type(2)::before {
+  content: " ";
+}
+
+.carte .age {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.carte .profession {
+  display: inline-block;
+  margin: 10px 0;
+  padding: 7px 12px;
+  color: #2563eb;
+  background: #edf4ff;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.carte .description {
+  max-width: 390px;
+  margin: 12px auto 0;
+  color: #667085;
+  line-height: 1.7;
+}

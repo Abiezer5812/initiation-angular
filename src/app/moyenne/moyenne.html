@@ -1,0 +1,23 @@
+<section class="card p-3 h-100">
+  <h4 class="text-center mb-3">Calculateur de moyenne</h4>
+
+  <input type="number" class="form-control mb-3" placeholder="Note 1" [(ngModel)]="note1" />
+  <input type="number" class="form-control mb-3" placeholder="Note 2" [(ngModel)]="note2" />
+  <input type="number" class="form-control mb-3" placeholder="Note 3" [(ngModel)]="note3" />
+
+  @if (toutesValides) {
+    <div
+      class="p-3 rounded text-center"
+      [class.text-bg-success]="moyenne >= 10"
+      [class.text-bg-danger]="moyenne < 10"
+    >
+      Moyenne : <strong>{{ moyenne.toFixed(2) }}</strong>
+      <br />
+      {{ moyenne >= 10 ? 'Admis' : 'Non admis' }}
+    </div>
+  } @else {
+    <div class="alert alert-warning text-center mb-0">
+      Saisissez les trois notes, comprises entre 0 et 20.
+    </div>
+  }
+</section>

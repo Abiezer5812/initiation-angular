@@ -1,0 +1,35 @@
+<section class="accueil">
+  <div class="hero">
+    <div class="infos">
+      <h4>Bienvenue sur mon application</h4>
+      <p class="presentation">{{ presentation }}</p>
+
+      <div class="actions">
+        <a class="bouton principal" routerLink="/etudiants">Voir les étudiants</a>
+        <a class="bouton secondaire" routerLink="/profil">Voir mon profil</a>
+        <a class="bouton secondaire" routerLink="/ajouter-etudiant">Ajouter un étudiant</a>
+      </div>
+
+      <div class="identite" aria-label="Informations personnelles">
+        <div><span>Nom</span><strong>{{ nom }}</strong></div>
+        <div><span>Prénom</span><strong>{{ prenom }}</strong></div>
+        <div><span>Âge</span><strong>{{ age }} ans</strong></div>
+        <div><span>Profession</span><strong>{{ profession }}</strong></div>
+      </div>
+    </div>
+
+    <div class="image">
+      <div class="orbit orbit-un"></div>
+      <div class="orbit orbit-deux"></div>
+      <div class="cadre-photo">
+        <img class="photo-profil" src="/img/profil.avif" alt="Portrait de Abiezer" />
+      </div>
+    </div>
+  </div>
+
+  <div class="slider-nav" aria-hidden="true">
+    <button type="button">&lt;</button>
+    <div class="points"><span class="actif"></span><span></span><span></span></div>
+    <button type="button">&gt;</button>
+  </div>
+</section>

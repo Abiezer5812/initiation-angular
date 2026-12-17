@@ -1,0 +1,36 @@
+<section class="student-page">
+  <div class="student-header">
+    <p class="eyebrow">Gestion des étudiants</p>
+    <h4>Ajouter un étudiant</h4>
+  </div>
+
+  <div class="student-grid">
+    <form class="student-form" (ngSubmit)="ajouter()">
+      <label>
+        Nom
+        <input type="text" [(ngModel)]="nom" name="nom" placeholder="Votre nom" />
+      </label>
+
+      <label>
+        Prénom
+        <input type="text" [(ngModel)]="prenom" name="prenom" placeholder="Votre prénom" />
+      </label>
+
+      <label>
+        Filière
+        <select [(ngModel)]="filiere" name="filiere">
+          <option value="" disabled>Choisir une filière</option>
+          @for (item of filieres; track item) {
+            <option [value]="item">{{ item }}</option>
+          }
+        </select>
+      </label>
+
+      @if (erreur) {
+        <p class="error">{{ erreur }}</p>
+      }
+
+      <button type="submit">Ajouter l'étudiant</button>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,49 @@
+.compteur {
+  max-width: 420px;
+  margin: 8vh auto;
+  padding: 32px;
+  border: 1px solid #e5ebf3;
+  border-radius: 18px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 14px 40px rgba(31, 49, 78, 0.08);
+}
+
+.compteur h4 {
+  margin: 0;
+  color: #172033;
+  font-weight: 800;
+}
+
+.valeur {
+  font-size: 5rem;
+  font-weight: bold;
+  color: #2563eb;
+  margin: 12px 0 24px;
+  line-height: 1;
+}
+
+.boutons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+button {
+  min-width: 54px;
+  height: 46px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  font-weight: 800;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}

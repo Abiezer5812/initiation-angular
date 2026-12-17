@@ -1,0 +1,20 @@
+<section class="card p-3 h-100">
+  <h4 class="text-center mb-3">Mot de passe</h4>
+
+  <div class="d-flex gap-2">
+    <input
+      class="form-control"
+      [(ngModel)]="motDePasse"
+      name="motDePasse"
+      [type]="afficher ? 'text' : 'password'"
+      placeholder="Mot de passe"
+    />
+    <button
+      class="btn btn-outline-secondary"
+      style="min-width: 110px;"
+      (click)="afficherMasquer()"
+    >
+      {{ afficher ? 'Masquer' : 'Afficher' }}
+    </button>
+  </div>
+</section>
