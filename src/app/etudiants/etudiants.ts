@@ -17,7 +17,7 @@ export class Etudiants {
 
   get etudiantsFiltres(): Etudiant[] {
     const mot = this.recherche.trim().toLowerCase();
-    return this.etudiantService.etudiants().filter((etudiant) =>
+    return this.etudiantService.getEtudiants().filter((etudiant) =>
       etudiant.nom.toLowerCase().includes(mot) ||
       etudiant.prenom.toLowerCase().includes(mot)
     );

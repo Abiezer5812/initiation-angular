@@ -14,6 +14,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
+  font-size: 1.125rem;
   background:
     radial-gradient(circle at top right, rgba(59, 130, 246, 0.12), transparent 28rem),
     #eef3f8;

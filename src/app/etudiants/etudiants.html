@@ -8,7 +8,7 @@
   </header>
 
   <div class="student-list">
-    <h4>Liste des étudiants <span>{{ etudiantService.etudiants().length }}</span></h4>
+    <h4>Liste des étudiants <span>{{ etudiantService.getEtudiants().length }}</span></h4>
     <input
       class="search"
       type="search"
@@ -22,6 +22,7 @@
       <article>
         <div class="avatar">{{ etudiant.prenom.charAt(0) }}{{ etudiant.nom.charAt(0) }}</div>
         <div class="student-details">
+          <span class="student-id">ID : {{ etudiant.id }}</span>
           <strong>{{ etudiant.prenom }} {{ etudiant.nom }}</strong>
           <p>{{ etudiant.filiere }}</p>
         </div>
@@ -30,7 +31,7 @@
         </button>
       </article>
     } @empty {
-      @if (etudiantService.etudiants().length === 0) {
+      @if (etudiantService.getEtudiants().length === 0) {
         <p class="empty-state">Aucun étudiant dans la liste.</p>
       } @else {
         <p class="empty-state">Aucun résultat.</p>

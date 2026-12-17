@@ -14,7 +14,7 @@
 .eyebrow {
   margin: 0 0 6px;
   color: #2563eb;
-  font-size: 0.78rem;
+  font-size: 0.95rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -22,7 +22,7 @@
 
 .students-header h4 {
   margin: 0;
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(2.2rem, 4.5vw, 3.2rem);
 }
 
 .student-list {
@@ -38,7 +38,7 @@
   align-items: center;
   justify-content: space-between;
   margin: 0 0 16px;
-  font-size: 1.25rem;
+  font-size: 1.45rem;
 }
 
 .student-list h4 span {
@@ -49,7 +49,7 @@
   color: #2563eb;
   background: #eaf2ff;
   border-radius: 50%;
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 
 .search {
@@ -73,20 +73,20 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 12px 4px;
+  padding: 16px 4px;
   border-top: 1px solid #edf1f6;
 }
 
 .avatar {
   display: grid;
-  width: 42px;
-  height: 42px;
-  flex: 0 0 42px;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
   place-items: center;
   color: #2563eb;
   background: #eaf2ff;
   border-radius: 12px;
-  font-size: 0.82rem;
+  font-size: 0.95rem;
   font-weight: 900;
 }
 
@@ -94,10 +94,23 @@
   flex: 1;
 }
 
+.student-id {
+  display: block;
+  margin-bottom: 3px;
+  color: #2563eb;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.student-details strong {
+  color: #172033;
+  font-size: 1.35rem;
+}
+
 .student-details p {
   margin: 2px 0 0;
-  color: #778194;
-  font-size: 0.88rem;
+  color: #5d6678;
+  font-size: 1.2rem;
 }
 
 .add-link,
@@ -143,6 +156,6 @@
   .delete-button {
     min-height: 36px;
     padding: 6px 9px;
-    font-size: 0.8rem;
+    font-size: 0.9rem;
   }
 }

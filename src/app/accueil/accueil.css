@@ -188,6 +188,7 @@
   display: inline-block;
   margin: 0 8px 18px 0;
   padding: 14px 22px;
+  font-size: 1.15rem;
   font-weight: 900;
   text-decoration: none;
   border-radius: 7px;
@@ -224,7 +225,7 @@
   align-items: baseline;
   gap: 7px;
   color: #315a7a;
-  font-size: 1rem;
+  font-size: 1.15rem;
 }
 
 .identite span {
@@ -233,7 +234,7 @@
 
 .identite strong {
   color: #12365a;
-  font-size: 1.05rem;
+  font-size: 1.2rem;
 }
 
 .slider-nav {
